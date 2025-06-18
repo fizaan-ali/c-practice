@@ -6,5 +6,6 @@ int main(){
     scanf("%[^\n]s", str); //It reads characters as long as we press enter as compare to scanf
     scanf("%9[^\n]s"); //It should also protect the length of the string as compared to above which can cause error
     gets(str); //It is the unsafest method of all above of them.
-    return 0;
+    return 0; 
 }
+// use only one of them......
