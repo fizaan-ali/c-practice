@@ -1,12 +1,45 @@
 # Binaries
 *.exe
 *.o
+*.out
+*.obj
 
 # Temporary or editor files
 *~
 *.swp
+*.swo
 
 # Build output directory
 /build/
-# also these files
+
+# Specific file types
 *.bat
+
+# IDE and Editor
+.vscode/
+.idea/
+*.code-workspace
+
+# Temporary files
+temp*
+tempCodeRunnerFile.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# System
+.DS_Store
+node_modules/
+
+# C/C++ specific
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.dwo
+*.pdb
+*.ilk
